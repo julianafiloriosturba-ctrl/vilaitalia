@@ -175,8 +175,11 @@
     </div>
   </div>
   <div class="suite-result" id="suiteResult">
-    <h2 class="suite-name" id="resultSuiteName"></h2>
-    <p class="suite-number" id="resultSuiteNumber"></p>
+    <div style="background:#000;color:#fff;border-radius:8px;padding:22px 16px;text-align:center;margin-bottom:16px">
+      <div style="font-size:12px;letter-spacing:4px;text-transform:uppercase;color:#E8CC7A;font-weight:600">Você está hospedado no</div>
+      <div id="resultSuiteNumber" style="font-family:'Playfair Display',serif;font-size:44px;font-weight:700;line-height:1.1;margin:8px 0 4px;color:#fff"></div>
+      <div id="resultSuiteName" style="font-family:'Playfair Display',serif;font-size:26px;font-style:italic;color:#E8CC7A"></div>
+    </div>
     <div id="suiteNotes" style="display:none;margin-bottom:12px"></div>
 
     <div style="background:#FFF3CD;border:3px solid #C0392B;border-radius:6px;padding:16px;margin-bottom:12px;color:#000">
@@ -960,7 +963,7 @@ function checkCode() {
     currentSuiteCode = suiteCode;
     var suite = SUITES[suiteCode];
     document.getElementById("resultSuiteName").textContent = "Suite " + suite.name;
-    document.getElementById("resultSuiteNumber").textContent = "QUARTO " + suite.number;
+    document.getElementById("resultSuiteNumber").textContent = "Quarto " + suite.number;
     document.getElementById("resultGateLogin").textContent = suite.gateLogin;
     document.getElementById("resultGatePass").textContent = suite.gatePass;
     document.getElementById("resultTTLock").textContent = input;
