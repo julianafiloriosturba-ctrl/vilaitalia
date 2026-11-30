@@ -42,22 +42,22 @@
   .horario-time{font-weight:500;color:var(--dark);}
   .video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:4px;margin-top:10px;}
   .video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none;}
-  .code-form{background:var(--dark);padding:36px 16px 52px;text-align:center;}
+  .code-form{background:#fff;border-bottom:1px solid #E5E0D5;padding:36px 16px 52px;text-align:center;}
   .code-input-wrap{max-width:320px;margin:24px auto 0;}
-  .code-input{width:100%;background:rgba(245,240,232,.06);border:1px solid rgba(201,168,76,.4);color:var(--cream);padding:16px;font-size:20px;letter-spacing:4px;text-align:center;border-radius:2px;outline:none;font-family:'DM Sans',sans-serif;}
+  .code-input{width:100%;background:#fff;border:2px solid #000;color:#000;padding:16px;font-size:20px;letter-spacing:4px;text-align:center;border-radius:2px;outline:none;font-family:'DM Sans',sans-serif;}
   .code-input:focus{border-color:var(--gold);}
   .code-input::placeholder{font-size:13px;letter-spacing:2px;opacity:.4;}
-  .code-btn{width:100%;margin-top:8px;background:var(--gold);color:var(--dark);border:none;padding:14px;font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:500;cursor:pointer;border-radius:2px;font-family:'DM Sans',sans-serif;}
-  .code-error{color:#E07070;font-size:13px;margin-top:8px;min-height:20px;}
+  .code-btn{width:100%;margin-top:8px;background:#000;color:#fff;border:none;padding:14px;font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:500;cursor:pointer;border-radius:2px;font-family:'DM Sans',sans-serif;}
+  .code-error{color:#C0392B;font-weight:600;font-size:13px;margin-top:8px;min-height:20px;}
   .suite-result{display:none;background:var(--warm-white);padding:36px 16px;max-width:600px;margin:0 auto;}
   .suite-name{font-family:'Playfair Display',serif;font-size:32px;color:var(--dark);text-align:center;margin-bottom:5px;}
   .suite-number{font-size:11px;letter-spacing:4px;text-transform:uppercase;color:var(--text-light);text-align:center;margin-bottom:28px;}
-  .access-item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid rgba(245,240,232,.08);flex-wrap:wrap;gap:6px;}
+  .access-item{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #E5E0D5;flex-wrap:wrap;gap:6px;}
   .access-item:last-child{border-bottom:none;}
-  .access-item-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,.7);}
-  .access-item-value{font-size:16px;font-weight:500;color:var(--cream);letter-spacing:1px;}
-  .access-item-value.mono{font-family:monospace;font-size:14px;color:var(--gold-light);}
-  .copy-btn{background:rgba(201,168,76,.15);border:1px solid rgba(201,168,76,.3);color:var(--gold);padding:4px 9px;font-size:11px;cursor:pointer;border-radius:2px;font-family:'DM Sans',sans-serif;}
+  .access-item-label{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#333;font-weight:600;}
+  .access-item-value{font-size:16px;font-weight:600;color:#000;letter-spacing:1px;}
+  .access-item-value.mono{font-family:monospace;font-size:15px;color:#000;}
+  .copy-btn{background:#FFF1C4;border:1px solid #C9A84C;color:#000;padding:4px 9px;font-size:11px;cursor:pointer;border-radius:2px;font-family:'DM Sans',sans-serif;}
   .benefit-card{background:white;border-radius:4px;overflow:hidden;margin-bottom:12px;border:1px solid rgba(74,55,40,.08);box-shadow:0 2px 12px rgba(0,0,0,.04);}
   .benefit-header{background:var(--dark);padding:16px 20px;display:flex;align-items:center;gap:12px;}
   .benefit-icon{font-size:24px;}
@@ -87,17 +87,22 @@
   .cta-btn.instagram{background:#E1306C;color:white;font-weight:600;}
   .cta-btn.cardapio{background:var(--terracotta);justify-content:center;gap:8px;}
   .cta-btn.maps{background:#34A853;}
-  .step{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid rgba(74,55,40,.08);align-items:flex-start;}
+  .step{display:flex;gap:14px;padding:12px 0;border-bottom:1px solid #E5E0D5;align-items:flex-start;}
   .step:last-child{border-bottom:none;}
   .step-num{background:var(--gold);color:var(--dark);width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;flex-shrink:0;margin-top:1px;}
-  .step-text{font-size:14px;color:rgba(245,240,232,.85);line-height:1.6;}
-  .step-text strong{color:var(--cream);}
-  .accordion-item{background:var(--dark);border-radius:4px;margin-bottom:8px;overflow:hidden;}
-  .accordion-btn{width:100%;background:none;border:none;color:var(--cream);padding:16px 18px;font-size:14px;font-family:'DM Sans',sans-serif;font-weight:500;cursor:pointer;display:flex;justify-content:space-between;align-items:center;text-align:left;border-bottom:1px solid rgba(201,168,76,.1);}
-  .accordion-btn:hover{background:rgba(201,168,76,.08);}
-  .acc-arrow{color:var(--gold);font-size:12px;transition:transform .3s;}
+  .step-text{font-size:15px;color:#000;line-height:1.6;}
+  .step-text strong{color:#000;}
+  .accordion-item{background:#fff;border:1px solid #D8D2C6;border-radius:6px;margin-bottom:8px;overflow:hidden;}
+  .accordion-btn{width:100%;background:#fff;border:none;color:#000;padding:16px 18px;font-size:15px;font-family:'DM Sans',sans-serif;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;align-items:center;text-align:left;border-bottom:1px solid #E5E0D5;}
+  .accordion-btn:hover{background:#FAF6EC;}
+  .acc-arrow{color:#000;font-size:12px;transition:transform .3s;}
   .acc-arrow.open{transform:rotate(180deg);}
-  .accordion-body{padding:16px 18px;background:rgba(26,20,16,.8);}
+  .accordion-body{padding:16px 18px;background:#fff;color:#000;}
+  #suite .section-title,#suite .section-sub{color:#000;}
+  #suite .section-title em{color:#7A5A00;}
+  #suite .hero-ornament{color:#555;}
+  #suite .back-btn{color:#000;border-color:#000;}
+  .suite-name{color:#000;}
   /* ADMIN */
   .admin-login{background:var(--dark);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:40px 16px;}
   .admin-login-box{background:rgba(245,240,232,.05);border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:40px 32px;width:100%;max-width:360px;text-align:center;}
@@ -142,7 +147,7 @@
   <div class="divider"></div>
   <div class="nav-cards">
     <a class="nav-card primary" onclick="showSection('suite')">🔐 Minha Suíte</a>
-    <a class="nav-card" onclick="showSection('guia')">📋 Guia da Estadia</a>
+    <a class="nav-card" onclick="showSection('guia')">📋 Info &amp; Wi-Fi</a>
     <a class="nav-card" onclick="showSection('regras')">📜 Regulamento</a>
     <a class="nav-card" onclick="showSection('restaurante')">🍕 Restaurante</a>
     <a class="nav-card" onclick="showSection('beneficios')">✨ Melhore sua Estadia</a>
@@ -156,7 +161,7 @@
 
 <!-- MINHA SUITE -->
 <div id="suite" class="section">
-  <div class="section-header">
+  <div class="section-header" style="background:#fff;border-bottom:1px solid #E5E0D5">
     <button class="back-btn" onclick="showHome()">← Voltar</button>
     <p class="hero-ornament" style="margin-bottom:10px">Acesso</p>
     <h2 class="section-title">Minha <em>Suíte</em></h2>
@@ -174,13 +179,29 @@
     <p class="suite-number" id="resultSuiteNumber"></p>
     <div id="suiteNotes" style="display:none;margin-bottom:12px"></div>
 
+    <div style="background:#FFF3CD;border:3px solid #C0392B;border-radius:6px;padding:16px;margin-bottom:12px;color:#000">
+      <div style="font-size:17px;font-weight:700;color:#C0392B;margin-bottom:8px">⚠️ IMPORTANTE: BAIXE O APLICATIVO</div>
+      <p style="font-size:15px;line-height:1.6;color:#000">Entrar neste site <strong>NÃO abre o portão</strong>. Para abrir o portão do estacionamento você precisa <strong>baixar o app eWeLink</strong> no seu celular (passo a passo em "Portão do Estacionamento" abaixo).</p>
+      <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap">
+        <a href="https://apps.apple.com/br/app/ewelink/id1035163158" target="_blank" style="background:#000;color:#fff;padding:10px 14px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600">🍎 App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=com.coolkit" target="_blank" style="background:#000;color:#fff;padding:10px 14px;border-radius:6px;text-decoration:none;font-size:13px;font-weight:600">🤖 Google Play</a>
+      </div>
+    </div>
+    <div style="background:#fff;border:1px solid #CCC;border-radius:6px;padding:14px;margin-bottom:12px;color:#000">
+      <div style="font-size:15px;font-weight:700;margin-bottom:8px">📶 Wi-Fi</div>
+      <div style="font-size:14px;line-height:1.8">
+        <strong>Rede Hóspedes:</strong> Hospedes_vila_italia 2G/5G<br>Senha: <strong>MAMMAMIA452</strong><br>
+        <strong>Rede Principal:</strong> Pousada_Vila_Italia 2G/5G<br>Senha: <strong>Pousadavila1.</strong> (com o ponto no final)
+      </div>
+    </div>
+
     <!-- PORTAO ESTACIONAMENTO -->
     <div class="accordion-item">
       <button class="accordion-btn" onclick="toggleAcc('portao')">
         <span>🚪 Portão do Estacionamento</span><span class="acc-arrow">▼</span>
       </button>
       <div class="accordion-body" id="body-portao" style="display:none">
-        <div style="font-size:13px;color:rgba(245,240,232,.8);margin-bottom:14px;line-height:1.7">Use o app <strong style="color:var(--cream)">eWeLink</strong> para abrir o portão e ligar a cascata da piscina.</div>
+        <div style="font-size:13px;color:#222;margin-bottom:14px;line-height:1.7">Use o app <strong style="color:#000">eWeLink</strong> para abrir o portão e ligar a cascata da piscina.</div>
         <div class="access-item">
           <span class="access-item-label">Login</span>
           <span class="access-item-value mono" id="resultGateLogin"></span>
@@ -191,34 +212,35 @@
           <span class="access-item-value mono" id="resultGatePass"></span>
           <button class="copy-btn" onclick="copyField('resultGatePass',this)">Copiar</button>
         </div>
-        <div style="background:rgba(201,168,76,.08);border-radius:4px;padding:12px;margin-top:14px">
-          <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;font-weight:600">Como usar</div>
-          <div class="step"><div class="step-num">1</div><div class="step-text">Baixe o app <strong>eWeLink</strong>:<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><a href="https://apps.apple.com/br/app/ewelink/id1035163158" target="_blank" style="display:inline-flex;align-items:center;gap:6px;background:rgba(245,240,232,.12);border:1px solid rgba(245,240,232,.25);color:var(--cream);padding:7px 12px;border-radius:6px;text-decoration:none;font-size:12px;font-weight:500">🍎 App Store</a><a href="https://play.google.com/store/apps/details?id=com.coolkit" target="_blank" style="display:inline-flex;align-items:center;gap:6px;background:rgba(245,240,232,.12);border:1px solid rgba(245,240,232,.25);color:var(--cream);padding:7px 12px;border-radius:6px;text-decoration:none;font-size:12px;font-weight:500">🤖 Google Play</a></div></div></div>
-          <div class="step"><div class="step-num">2</div><div class="step-text">Entre com login e senha acima</div></div>
-          <div class="step"><div class="step-num">3</div><div class="step-text">Toque em <strong>Portão Vila Italia</strong> para abrir</div></div>
-          <div class="step"><div class="step-num">4</div><div class="step-text">Para a <strong>cascata da piscina</strong>, toque no botão correspondente</div></div>
-          <div style="font-size:12px;color:rgba(245,240,232,.6);margin-top:10px;line-height:1.7">⚠️ Portão fecha automaticamente após 1 minuto<br>⚠️ Abra somente quando estiver na frente do portão<br>⚠️ Tudo em minúsculo</div>
+        <div style="background:#FFF8E1;border-radius:4px;padding:12px;margin-top:14px">
+          <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#7A5A00;margin-bottom:10px;font-weight:600">Como usar</div>
+          <div class="step"><div class="step-num">1</div><div class="step-text">Baixe o app <strong>eWeLink</strong>:<div style="display:flex;gap:8px;margin-top:8px;flex-wrap:wrap"><a href="https://apps.apple.com/br/app/ewelink/id1035163158" target="_blank" style="display:inline-flex;align-items:center;gap:6px;background:#F1ECE2;border:1px solid #BBB;color:#000;padding:7px 12px;border-radius:6px;text-decoration:none;font-size:12px;font-weight:500">🍎 App Store</a><a href="https://play.google.com/store/apps/details?id=com.coolkit" target="_blank" style="display:inline-flex;align-items:center;gap:6px;background:#F1ECE2;border:1px solid #BBB;color:#000;padding:7px 12px;border-radius:6px;text-decoration:none;font-size:12px;font-weight:500">🤖 Google Play</a></div></div></div>
+          <div class="step"><div class="step-num">2</div><div class="step-text">Abra o app e <strong>deslize a tela para a DIREITA</strong> (passe as telas de apresentação) até aparecer a tela de <strong>login e senha</strong></div></div>
+          <div class="step"><div class="step-num">3</div><div class="step-text">Digite o <strong>login e a senha</strong> mostrados acima (não precisa criar conta)</div></div>
+          <div class="step"><div class="step-num">4</div><div class="step-text">Toque 1 ou 2 vezes em <strong>PORTÃO VILA ITALIA</strong> para abrir.</div></div>
+          <div class="step"><div class="step-num">5</div><div class="step-text">Para a <strong>cascata da piscina</strong>, toque no botão correspondente</div></div>
+          <div style="font-size:12px;color:#222;margin-top:10px;line-height:1.7">⚠️ Portão fecha automaticamente após 1 minuto<br>⚠️ Abra somente quando estiver na frente do portão<br>⚠️ Tudo em minúsculo</div>
         </div>
       </div>
     </div>
 
     <!-- PORTA DA SUITE -->
-    <div class="accordion-item">
+    <div class="accordion-item" id="acc-porta">
       <button class="accordion-btn" onclick="toggleAcc('porta')">
         <span>🔑 Porta da Suíte</span><span class="acc-arrow">▼</span>
       </button>
       <div class="accordion-body" id="body-porta" style="display:none">
         <div class="access-item" style="margin-bottom:10px">
           <span class="access-item-label">Senha</span>
-          <span class="access-item-value" id="resultTTLock" style="font-size:22px;letter-spacing:4px;font-weight:700;color:var(--gold-light)"></span>
+          <span class="access-item-value" id="resultTTLock" style="font-size:22px;letter-spacing:4px;font-weight:700;color:#7A5A00"></span>
           <button class="copy-btn" onclick="copyField('resultTTLock',this)">Copiar</button>
         </div>
-        <div style="background:rgba(201,168,76,.08);border-radius:4px;padding:12px;margin-top:8px">
-          <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:10px;font-weight:600">Como usar</div>
+        <div style="background:#FFF8E1;border-radius:4px;padding:12px;margin-top:8px">
+          <div style="font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#7A5A00;margin-bottom:10px;font-weight:600">Como usar</div>
           <div class="step"><div class="step-num">1</div><div class="step-text">Digite a senha no teclado da fechadura</div></div>
           <div class="step"><div class="step-num">2</div><div class="step-text">Pressione <strong>#</strong> para confirmar</div></div>
           <div class="step"><div class="step-num">3</div><div class="step-text">Aguarde o bipe verde — a porta abre</div></div>
-          <a href="https://www.youtube.com/shorts/YmlOAkqjygI" target="_blank" style="display:block;margin-top:10px;font-size:13px;color:var(--gold-light);text-decoration:none;font-weight:500">▶ Ver vídeo: como usar a fechadura →</a>
+          <a href="https://www.youtube.com/shorts/YmlOAkqjygI" target="_blank" style="display:block;margin-top:10px;font-size:13px;color:#7A5A00;text-decoration:underline;font-weight:600">▶ Ver vídeo: como usar a fechadura →</a>
         </div>
       </div>
     </div>
@@ -231,10 +253,10 @@
       <div class="accordion-body" id="body-pedestre" style="display:none">
         <div class="access-item">
           <span class="access-item-label">Senha</span>
-          <span class="access-item-value" style="font-size:22px;font-weight:700;color:var(--cream);letter-spacing:4px">2525#</span>
+          <span class="access-item-value" style="font-size:22px;font-weight:700;color:#000;letter-spacing:4px">2525</span>
           <button class="copy-btn" id="btn-pedestre">Copiar</button>
         </div>
-        <div style="font-size:12px;color:rgba(245,240,232,.6);margin-top:10px">⚠️ Sempre finalize com #</div>
+        <div style="font-size:12px;color:#222;margin-top:10px">⚠️ Digite a senha no teclado do portão pequeno externo</div>
       </div>
     </div>
 
@@ -245,10 +267,10 @@
       </button>
       <div class="accordion-body" id="body-consumo" style="display:none">
         <div id="consumoGuestList"></div>
-        <div id="consumoGuestEmpty" style="font-size:14px;color:rgba(245,240,232,.4);text-align:center;padding:16px">Nenhum consumo lançado ainda.</div>
+        <div id="consumoGuestEmpty" style="font-size:14px;color:#222;text-align:center;padding:16px">Nenhum consumo lançado ainda.</div>
         <div id="consumoGuestTotal" style="display:none;margin-top:14px;padding-top:14px;border-top:1px solid rgba(201,168,76,.2);display:flex;justify-content:space-between;align-items:center">
-          <span style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:rgba(245,240,232,.5)">Total</span>
-          <span id="consumoGuestTotalValue" style="font-size:22px;font-weight:700;color:var(--gold-light)"></span>
+          <span style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#222">Total</span>
+          <span id="consumoGuestTotalValue" style="font-size:22px;font-weight:700;color:#7A5A00"></span>
         </div>
       </div>
     </div>
@@ -259,20 +281,20 @@
         <span>🧊 Frigobar</span><span class="acc-arrow">▼</span>
       </button>
       <div class="accordion-body" id="body-frigobar" style="display:none">
-        <p style="font-size:12px;color:rgba(245,240,232,.55);margin-bottom:14px">Verifique o inventário no check-in. Informe o consumo no checkout.</p>
+        <p style="font-size:12px;color:#222;margin-bottom:14px">Verifique o inventário no check-in. Informe o consumo no checkout.</p>
         <table style="width:100%;border-collapse:collapse;font-size:13px">
-          <thead><tr style="background:rgba(201,168,76,.15);color:var(--cream)"><th style="padding:8px 10px;text-align:left;font-weight:500;font-size:11px;letter-spacing:1px">QT</th><th style="padding:8px 10px;text-align:left;font-weight:500;font-size:11px;letter-spacing:1px">Item</th><th style="padding:8px 10px;text-align:right;font-weight:500;font-size:11px;letter-spacing:1px">Preço</th></tr></thead>
+          <thead><tr style="background:#FFF1C4;color:#000"><th style="padding:8px 10px;text-align:left;font-weight:500;font-size:11px;letter-spacing:1px">QT</th><th style="padding:8px 10px;text-align:left;font-weight:500;font-size:11px;letter-spacing:1px">Item</th><th style="padding:8px 10px;text-align:right;font-weight:500;font-size:11px;letter-spacing:1px">Preço</th></tr></thead>
           <tbody>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">02</td><td style="padding:8px 10px;color:var(--cream)">Água</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$5,00</td></tr>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">02</td><td style="padding:8px 10px;color:var(--cream)">Água com Gás</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$5,00</td></tr>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">02</td><td style="padding:8px 10px;color:var(--cream)">Coca-Cola</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$8,00</td></tr>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">01</td><td style="padding:8px 10px;color:var(--cream)">Coca Zero</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$8,00</td></tr>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">01</td><td style="padding:8px 10px;color:var(--cream)">Guaraná</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$8,00</td></tr>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">01</td><td style="padding:8px 10px;color:var(--cream)">Schweppes</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$8,00</td></tr>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">02</td><td style="padding:8px 10px;color:var(--cream)">Cerveja Heineken</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$12,00</td></tr>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">02</td><td style="padding:8px 10px;color:var(--cream)">Achocolatado</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$6,00</td></tr>
-            <tr style="border-bottom:1px solid rgba(245,240,232,.08)"><td style="padding:8px 10px;color:rgba(245,240,232,.5)">02</td><td style="padding:8px 10px;color:var(--cream)">Biscoito Doce</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$5,00</td></tr>
-            <tr><td style="padding:8px 10px;color:rgba(245,240,232,.5)">01</td><td style="padding:8px 10px;color:var(--cream)">Amendoim ou Salgadinho</td><td style="padding:8px 10px;text-align:right;color:var(--gold)">R$5,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">02</td><td style="padding:8px 10px;color:#000">Água</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$5,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">02</td><td style="padding:8px 10px;color:#000">Água com Gás</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$5,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">02</td><td style="padding:8px 10px;color:#000">Coca-Cola</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$8,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">01</td><td style="padding:8px 10px;color:#000">Coca Zero</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$8,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">01</td><td style="padding:8px 10px;color:#000">Guaraná</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$8,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">01</td><td style="padding:8px 10px;color:#000">Schweppes</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$8,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">02</td><td style="padding:8px 10px;color:#000">Cerveja Heineken</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$12,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">02</td><td style="padding:8px 10px;color:#000">Achocolatado</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$6,00</td></tr>
+            <tr style="border-bottom:1px solid #222"><td style="padding:8px 10px;color:#222">02</td><td style="padding:8px 10px;color:#000">Biscoito Doce</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$5,00</td></tr>
+            <tr><td style="padding:8px 10px;color:#222">01</td><td style="padding:8px 10px;color:#000">Amendoim ou Salgadinho</td><td style="padding:8px 10px;text-align:right;color:#7A5A00">R$5,00</td></tr>
           </tbody>
         </table>
       </div>
@@ -295,6 +317,7 @@
       </button>
       <div class="accordion-body" id="body-vid107" style="display:none">
         <div class="video-wrap"><iframe src="https://www.youtube.com/embed/AG2VrmGhwsw" allowfullscreen loading="lazy"></iframe></div>
+        <a href="https://youtu.be/AG2VrmGhwsw" target="_blank" style="display:block;margin-top:10px;font-size:14px;color:#7A5A00;font-weight:600;text-decoration:underline">▶ Abrir o vídeo no YouTube →</a>
       </div>
     </div>
 
@@ -309,7 +332,7 @@
   <div class="section-header">
     <button class="back-btn" onclick="showHome()">← Voltar</button>
     <p class="hero-ornament" style="margin-bottom:10px">Informações</p>
-    <h2 class="section-title">Guia da <em>Estadia</em></h2>
+    <h2 class="section-title">Info &amp; <em>Wi-Fi</em></h2>
   </div>
   <div class="section-body">
     <div class="info-card" style="background:rgba(201,168,76,.06);border-color:rgba(201,168,76,.25)">
@@ -396,8 +419,18 @@
       </div>
     </div>
     <div class="info-card">
+      <div class="info-card-icon">🎬</div>
+      <h3>Projetor — Área Externa</h3>
+      <p>Disponível para os hóspedes na área externa, com som em volume normal, até as 22h.</p>
+      <div style="background:rgba(74,55,40,.05);border-radius:4px;padding:12px 14px;margin-top:10px;font-size:13px;color:var(--text-light);line-height:1.8">
+        🛋️ Guarde as almofadas e puffs nos locais de origem<br>
+        🎮 Controle remoto dentro da casinha<br>
+        ⏰ Uso até as 22h
+      </div>
+    </div>
+    <div class="info-card">
       <div class="info-card-icon">🔐</div>
-      <h3>Como usar a fechadura TTLock</h3>
+      <h3>Como usar a fechadura da suíte</h3>
       <div class="video-wrap" style="margin-top:14px"><iframe src="https://www.youtube.com/embed/YmlOAkqjygI" allowfullscreen loading="lazy"></iframe></div>
     </div>
     <div class="info-card">
@@ -436,9 +469,14 @@
       <div class="tag" style="background:#8E44AD;color:white">Pet Friendly</div>
       <div class="rule-item"><span class="rule-num">✓</span><span>Aceito apenas animais de até 10 kg. Carteira de vacinação obrigatória no check-in.</span></div>
       <div class="rule-item"><span class="rule-num">⛔</span><span>Proibido acesso à piscina, restaurante, academia e espaço kids. <span class="multa-badge">Multa: R$ 50,00</span></span></div>
-    <div class="rule-item"><span class="rule-num">⛔</span><span>Não é permitido deixar os cães sozinhos na suíte em nenhum momento. <span class="multa-badge">Multa: R$ 50,00</span></span></div>
-    <div class="⛔</span><span><div class="rule-item">Não é permitido que os cães fiquem sem coleira nas áreas comuns da pousada. As necessidades do pet são de responsabilidade do proprietário, que deverá recolhê-las imediatamente. <span class="multa-badge">Multa: R$ 50,00 ou cancelamento da reserva sem indenização</span></span></div>
-    </div> 
+    </div>
+    <div class="info-card">
+      <div class="tag" style="background:#2C3E50;color:white">Projetor / Área Externa</div>
+      <div class="rule-item"><span class="rule-num">⏰</span><span>Uso permitido até as 22h, com som em volume normal.</span></div>
+      <div class="rule-item"><span class="rule-num">🛋️</span><span>Ao final, guarde as almofadas e puffs nos locais de origem.</span></div>
+      <div class="rule-item"><span class="rule-num">🎮</span><span>O controle remoto deve voltar para dentro da casinha.</span></div>
+      <div class="rule-item"><span class="rule-num">🤝</span><span>Zele pelo equipamento. <span class="multa-badge">Multa: R$ 50,00</span></span></div>
+    </div>
     <div class="info-card">
       <div class="tag">Check-out Flexível</div>
       <div class="horario-row"><span class="horario-day">Até as 12h</span><span class="horario-time" style="color:var(--sage)">Sem cobrança</span></div>
@@ -451,15 +489,21 @@
 
 <!-- RESTAURANTE -->
 <div id="restaurante" class="section">
-     <div class="info-card" style="text-align:center;background:rgba(192,57,43,.06);border-color:rgba(192,57,43,.25)">
+  <div class="section-header">
+    <button class="back-btn" onclick="showHome()">← Voltar</button>
+    <p class="hero-ornament" style="margin-bottom:10px">Gastronomia</p>
+    <h2 class="section-title">Trattoria<br><em>Vila Italia</em></h2>
+  </div>
+  <div class="section-body">
+    <div class="info-card" style="text-align:center;background:rgba(192,57,43,.06);border-color:rgba(192,57,43,.25)">
       <div class="info-card-icon">🚫</div>
       <h3>Restaurante temporariamente fechado</h3>
       <p style="margin-top:8px">Estamos de pausa por aqui! Nosso cardápio volta em breve.</p>
       <p style="margin-top:12px;font-size:13px;color:var(--text-light)">Qualquer necessidade, fale com a recepção:</p>
       <a href="https://wa.me/5585991727796" target="_blank" class="cta-btn" style="background:#25D366;justify-content:center;gap:10px;margin-top:10px">💬 Falar com a Recepção</a>
     </div>
-
-  <div class="footer">Trattoria Vila Italia · (85) 99172-7796</div>
+  </div>
+  <div class="footer">Vila Italia · Aquiraz · Ceará</div>
 </div>
 
 <!-- BENEFICIOS -->
@@ -498,6 +542,7 @@
     </div>
     <a href="https://wa.me/5585991727796" target="_blank" class="cta-btn" style="background:#25D366;justify-content:center;gap:10px;font-size:15px;margin-bottom:14px">💬 Solicitar pelo WhatsApp</a>
   </div>
+  <div style="max-width:700px;margin:0 auto;padding:0 16px 20px;font-size:12px;color:var(--text-light);text-align:center">📅 Descontos sujeitos à validade de cada parceiro. Confirme a data e as condições antes de usar.</div>
   <div class="footer">Vila Italia · Porto das Dunas · Aquiraz · Ceará</div>
 </div>
 
@@ -539,8 +584,20 @@
       <div class="benefit-body"><p>10% de desconto no garçom + uma batata pequena de brinde. Só na unidade Porto das Dunas.</p><a href="https://www.instagram.com/567burger?igsh=MXJubXcydGQ1cThrZw==" target="_blank" class="cta-btn instagram">📸 @567burger →</a></div>
     </div>
     <div class="benefit-card">
-      <div class="benefit-header"><span class="benefit-icon">🌊</span><span class="benefit-title">Parque Engenhoca</span><span class="benefit-discount">Desconto + Água de Coco</span></div>
-      <div class="benefit-body"><p>Desconto exclusivo com brinde de água de coco incluso.</p><a href="https://parqueengenhocaafiliados.com.br?eng_token/ref=66" target="_blank" style="color:var(--terracotta);font-size:13px;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor">Acessar link do desconto →</a></div>
+      <div class="benefit-header"><span class="benefit-icon">🏖️</span><span class="benefit-title">Barraca Sol e Mar</span><span class="benefit-discount">15% OFF</span></div>
+      <div class="benefit-body"><p>Barraca de praia na Prainha. 15% de desconto na conta.</p><a href="https://www.instagram.com/barraca_solemar" target="_blank" class="cta-btn instagram">📸 @barraca_solemar →</a></div>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-header"><span class="benefit-icon">🍽️</span><span class="benefit-title">Restaurante Tio Clovis</span><span class="benefit-discount">Drink ou Chopp grátis</span></div>
+      <div class="benefit-body"><p>Novo restaurante em cima do Shopping Borah. 1 drink ou chopp grátis na compra de um menu para dois.</p></div>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-header"><span class="benefit-icon">🏎️</span><span class="benefit-title">Passeio de Buggy</span><span class="benefit-discount">10% OFF</span></div>
+      <div class="benefit-body"><p>10% de desconto no passeio de buggy. Reserve com a recepção.</p><a href="https://wa.me/5585991727796" target="_blank" class="cta-btn" style="background:#25D366;justify-content:center">💬 Reservar com a Recepção →</a></div>
+    </div>
+    <div class="benefit-card">
+      <div class="benefit-header"><span class="benefit-icon">🌊</span><span class="benefit-title">Parque Engenhoca</span><span class="benefit-discount">Dica</span></div>
+      <div class="benefit-body"><p>A oferta especial terminou, mas deixamos a dica: um ótimo passeio para quem gosta de parque aquático.</p><a href="https://parqueengenhocaafiliados.com.br?eng_token/ref=66" target="_blank" style="color:var(--terracotta);font-size:13px;font-weight:500;text-decoration:none;border-bottom:1px solid currentColor">Ver o parque →</a></div>
     </div>
     <div class="benefit-card">
       <div class="benefit-header"><span class="benefit-icon">⚡</span><span class="benefit-title">Elektroid</span><span class="benefit-discount">5% OFF + Frete Grátis</span></div>
@@ -754,7 +811,7 @@ var SUITES = {
   "vila104":{"name":"Firenze","number":"104","gateLogin":"104firenze@gmail.com","gatePass":"vilaitalia123"},
   "vila105":{"name":"La Maddalena","number":"105","gateLogin":"lamaddalena105@gmail.com","gatePass":"vilaitalia123"},
   "vila106":{"name":"Taormina","number":"106","gateLogin":"lataormina106@gmail.com","gatePass":"vilaitalia123"},
-  "vila107":{"name":"Napoli","number":"107","gateLogin":"107lanapoli@gmail.com","gatePass":"vilaitalia123","fixedTTLock":"17171717#"},
+  "vila107":{"name":"Napoli","number":"107","gateLogin":"107lanapoli@gmail.com","gatePass":"vilaitalia123","fixedTTLock":"107107107#"},
   "vila108":{"name":"Milano","number":"108","gateLogin":"108milano108@gmail.com","gatePass":"vilaitalia123","notes":["Mini cozinha disponivel no quarto","AVISO: A camareira nao lava louca"]},
   "vila201":{"name":"Venezia","number":"201","gateLogin":"lavenezia201@gmail.com","gatePass":"vilaitalia123"},
   "vila202":{"name":"Isola de Capri","number":"202","gateLogin":"isoladecapri202@gmail.com","gatePass":"vilaitalia123"},
@@ -908,6 +965,7 @@ function checkCode() {
     document.getElementById("resultGatePass").textContent = suite.gatePass;
     document.getElementById("resultTTLock").textContent = input;
     document.getElementById("acc-107").style.display = (suiteCode === "vila107") ? "block" : "none";
+    document.getElementById("acc-porta").style.display = (suiteCode === "vila107") ? "none" : "block";
     document.getElementById("acc-sauna").style.display = (suiteCode === "vila206") ? "block" : "none";
     var notesEl = document.getElementById("suiteNotes");
     if (suite.notes && suite.notes.length > 0) {
@@ -944,7 +1002,7 @@ document.getElementById("codeInput").addEventListener("keydown", function(e) {
   if (e.key === "Enter") checkCode();
 });
 document.getElementById("btn-pedestre").addEventListener("click", function() {
-  navigator.clipboard && navigator.clipboard.writeText("1111#");
+  navigator.clipboard && navigator.clipboard.writeText("2525");
   var b = this; b.textContent = "OK";
   setTimeout(function(){ b.textContent = "Copiar"; }, 1500);
 });
